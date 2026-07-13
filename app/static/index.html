@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="COEVAD FatraPro — plateforme de gestion de la collecte, du tri, de la valorisation et des opérations coopératives.">
+  <title>COEVAD | FatraPro</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <!-- SITE PUBLIC -->
+  <div id="publicSite">
+    <header class="public-header">
+      <div class="container nav">
+        <a class="brand" href="#accueil" aria-label="Accueil COEVAD">
+          <span class="brand-mark">♻</span>
+          <span>
+            <strong>COEVAD</strong>
+            <small>Coopérative écologique</small>
+          </span>
+        </a>
+
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Ouvrir le menu">☰</button>
+
+        <nav class="public-nav" id="publicNav">
+          <a href="#accueil">Accueil</a>
+          <a href="#services">Services</a>
+          <a href="#processus">Processus</a>
+          <a href="#impact">Impact</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="btn btn-primary" data-open-login>Accéder à FatraPro</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Collecter • Trier • Transformer • Valoriser</span>
+            <h1>Une gestion moderne des déchets au service des communautés.</h1>
+            <p>
+              COEVAD coordonne ses membres, ses cellules locales, ses tournées,
+              ses pesées, ses stocks et ses finances dans une plateforme unique.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-accent" data-open-login>Connexion employés</button>
+              <a class="btn btn-ghost" href="#services">Découvrir les services</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-head">
+              <div>
+                <small>Vue opérationnelle</small>
+                <h2>Activité du mois</h2>
+              </div>
+              <span class="status-pill"><i></i>Système actif</span>
+            </div>
+
+            <div class="hero-kpis">
+              <article><span>Déchets collectés</span><strong>12,8 t</strong></article>
+              <article><span>Taux de valorisation</span><strong>74 %</strong></article>
+              <article><span>Collectes réalisées</span><strong>386</strong></article>
+              <article><span>Membres actifs</span><strong>128</strong></article>
+            </div>
+
+            <div class="progress-box">
+              <div><span>Objectif mensuel</span><strong>74 %</strong></div>
+              <div class="progress"><span style="width:74%"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" id="impact">
+        <div class="container stat-grid">
+          <article><strong>12,8 t</strong><span>collectées</span></article>
+          <article><strong>9,4 t</strong><span>valorisées</span></article>
+          <article><strong>18</strong><span>communautés</span></article>
+          <article><strong>42</strong><span>emplois verts</span></article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow dark">Nos services</span>
+            <h2>Une chaîne de gestion complète</h2>
+            <p>De la demande de collecte jusqu’à la vente des matières et produits valorisés.</p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="service-card"><span>🚛</span><h3>Collecte</h3><p>Planification des demandes ponctuelles et des contrats récurrents.</p></article>
+            <article class="service-card"><span>⚖️</span><h3>Pesée</h3><p>Enregistrement du poids brut, de la tare et du poids net.</p></article>
+            <article class="service-card"><span>🗂️</span><h3>Tri</h3><p>Classification des déchets par catégorie, qualité et destination.</p></article>
+            <article class="service-card"><span>♻️</span><h3>Valorisation</h3><p>Transformation en compost, matières recyclables et produits finis.</p></article>
+            <article class="service-card"><span>📦</span><h3>Stocks</h3><p>Traçabilité des entrées, transferts, pertes et ventes.</p></article>
+            <article class="service-card"><span>📊</span><h3>Rapports</h3><p>Suivi opérationnel, financier, social et environnemental.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="processus">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow dark">Processus</span>
+            <h2>Du déchet à la ressource</h2>
+          </div>
+          <div class="process-grid">
+            <article><b>01</b><h3>Demande</h3><p>Le client soumet une demande ou dispose d’un contrat.</p></article>
+            <article><b>02</b><h3>Tournée</h3><p>La cellule affecte une équipe, un véhicule et un circuit.</p></article>
+            <article><b>03</b><h3>Réception</h3><p>Les déchets sont pesés et rattachés à la tournée.</p></article>
+            <article><b>04</b><h3>Tri</h3><p>Les matières sont classées, rejetées ou valorisées.</p></article>
+            <article><b>05</b><h3>Commercialisation</h3><p>Les produits et matières sont stockés puis vendus.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container cta">
+          <div>
+            <span class="eyebrow dark">COEVAD</span>
+            <h2>Une seule plateforme pour piloter les opérations.</h2>
+            <p>Le tableau de bord FatraPro est réservé aux employés et responsables autorisés.</p>
+          </div>
+          <button class="btn btn-dark" data-open-login>Ouvrir FatraPro</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="public-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand light" href="#accueil">
+            <span class="brand-mark">♻</span>
+            <span><strong>COEVAD</strong><small>Coopérative écologique</small></span>
+          </a>
+          <p>Gestion responsable des déchets, création d’emplois verts et valorisation des ressources locales.</p>
+        </div>
+        <div><h3>Services</h3><a href="#services">Collecte</a><a href="#services">Tri</a><a href="#services">Valorisation</a></div>
+        <div><h3>Plateforme</h3><button class="footer-link" data-open-login>Connexion employés</button><a href="#impact">Impact</a></div>
+      </div>
+      <div class="container footer-bottom">© 2026 COEVAD — Prototype FatraPro.</div>
+    </footer>
+  </div>
+
+  <!-- CONNEXION -->
+  <div class="overlay hidden" id="loginOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="login-card">
+      <button class="icon-btn close-login" id="closeLogin" aria-label="Fermer">×</button>
+      <div class="login-brand">
+        <span class="brand-mark">♻</span>
+        <div><strong>FatraPro</strong><small>Portail sécurisé COEVAD</small></div>
+      </div>
+      <h2 id="loginTitle">Connexion employé</h2>
+      <p class="muted">Utilisez un compte de démonstration ci-dessous.</p>
+
+      <form id="loginForm" class="form-stack">
+        <label>
+          Adresse électronique
+          <input type="email" id="loginEmail" required autocomplete="username" placeholder="nom@coevad.ht">
+        </label>
+        <label>
+          Mot de passe
+          <div class="password-field">
+            <input type="password" id="loginPassword" required autocomplete="current-password" placeholder="••••••••">
+            <button type="button" id="togglePassword" aria-label="Afficher le mot de passe">👁</button>
+          </div>
+        </label>
+        <p class="form-error hidden" id="loginError">Identifiants incorrects.</p>
+        <button class="btn btn-primary full" type="submit">Se connecter</button>
+      </form>
+
+      <div class="demo-accounts hidden">
+        <h3>Comptes de démonstration</h3>
+        <button data-demo-login="admin@coevad.ht|admin123"><b>Administrateur</b><span>admin@coevad.ht</span></button>
+        <button data-demo-login="direction@coevad.ht|direction123"><b>Direction</b><span>direction@coevad.ht</span></button>
+        <button data-demo-login="collecte@coevad.ht|collecte123"><b>Collecte</b><span>collecte@coevad.ht</span></button>
+        <button data-demo-login="tri@coevad.ht|tri123"><b>Tri & stocks</b><span>tri@coevad.ht</span></button>
+        <button data-demo-login="compta@coevad.ht|compta123"><b>Comptabilité</b><span>compta@coevad.ht</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION -->
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand light" href="#" data-nav="dashboard">
+          <span class="brand-mark">♻</span>
+          <span><strong>FatraPro</strong><small>COEVAD</small></span>
+        </a>
+        <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Fermer le menu">×</button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+
+      <div class="sidebar-user">
+        <div class="avatar" id="sidebarAvatar">ET</div>
+        <div>
+          <strong id="sidebarName">Employé</strong>
+          <span id="sidebarRole">Rôle</span>
+        </div>
+        <button class="icon-btn" id="logoutBtn" title="Déconnexion">↪</button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+        <div>
+          <h1 id="pageTitle">Tableau de bord</h1>
+          <p id="pageSubtitle">Vue synthétique des opérations.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn notification-button" id="notificationBtn" aria-label="Notifications">
+            🔔 <span id="notificationCount">3</span>
+          </button>
+          <div class="date-chip" id="currentDate"></div>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace"></main>
+    </div>
+
+    <aside class="notification-panel" id="notificationPanel">
+      <div class="panel-title">
+        <div><h2>Notifications</h2><p>Alertes et activités récentes</p></div>
+        <button class="icon-btn" id="closeNotifications">×</button>
+      </div>
+      <div id="notificationList" class="notification-list"></div>
+    </aside>
+  </div>
+
+  <!-- MODALE CRUD -->
+  <div class="overlay hidden" id="formOverlay">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div><h2 id="modalTitle">Nouvel enregistrement</h2><p id="modalSubtitle"></p></div>
+        <button class="icon-btn" id="closeModal">×</button>
+      </div>
+      <form id="dynamicForm" class="dynamic-form"></form>
+    </div>
+  </div>
+
+  <!-- MODALE CONFIRMATION -->
+  <div class="overlay hidden" id="confirmOverlay">
+    <div class="confirm-card">
+      <div class="confirm-icon">!</div>
+      <h2 id="confirmTitle">Confirmer l’action</h2>
+      <p id="confirmMessage">Cette action est irréversible.</p>
+      <div class="confirm-actions">
+        <button class="btn btn-light" id="cancelConfirm">Annuler</button>
+        <button class="btn btn-danger" id="acceptConfirm">Confirmer</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
